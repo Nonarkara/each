@@ -7,157 +7,183 @@
       "key": "eyebrow-caps@src/components/SheetsSettingsModal.tsx",
       "rule": "eyebrow-caps",
       "file": "src/components/SheetsSettingsModal.tsx",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
-      "key": "font-not-loaded@scripts/check-design.mjs",
+      "key": "font-not-loaded",
       "rule": "font-not-loaded",
       "file": "scripts/check-design.mjs",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "project"
     },
     {
       "key": "heavy-image@docs/hero-banner.jpg",
       "rule": "heavy-image",
       "file": "docs/hero-banner.jpg",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "index-key@src/components/ui/Axiom.tsx",
       "rule": "index-key",
       "file": "src/components/ui/Axiom.tsx",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "index-key@src/modules/crm/CrmModule.tsx",
       "rule": "index-key",
       "file": "src/modules/crm/CrmModule.tsx",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "index-key@src/modules/erp/ErpModule.tsx",
       "rule": "index-key",
       "file": "src/modules/erp/ErpModule.tsx",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "index-key@src/modules/intake/IntakeModule.tsx",
       "rule": "index-key",
       "file": "src/modules/intake/IntakeModule.tsx",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "index-key@src/modules/security/SecurityModule.tsx",
       "rule": "index-key",
       "file": "src/modules/security/SecurityModule.tsx",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "lang-th@src/App.tsx",
       "rule": "lang-th",
       "file": "src/App.tsx",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "lang-th@src/components/CloudMirrors.tsx",
       "rule": "lang-th",
       "file": "src/components/CloudMirrors.tsx",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "lang-th@src/components/MirrorReview.tsx",
       "rule": "lang-th",
       "file": "src/components/MirrorReview.tsx",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "lang-th@src/components/QuickNavigation.tsx",
       "rule": "lang-th",
       "file": "src/components/QuickNavigation.tsx",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "lang-th@src/components/SheetsSettingsModal.tsx",
       "rule": "lang-th",
       "file": "src/components/SheetsSettingsModal.tsx",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "lang-th@src/components/Shell.tsx",
       "rule": "lang-th",
       "file": "src/components/Shell.tsx",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "lang-th@src/components/WorkspaceRecovery.tsx",
       "rule": "lang-th",
       "file": "src/components/WorkspaceRecovery.tsx",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "lang-th@src/modules/act/ActModule.tsx",
       "rule": "lang-th",
       "file": "src/modules/act/ActModule.tsx",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "lang-th@src/modules/auth/LoginGate.tsx",
       "rule": "lang-th",
       "file": "src/modules/auth/LoginGate.tsx",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "lang-th@src/modules/crm/CrmModule.tsx",
       "rule": "lang-th",
       "file": "src/modules/crm/CrmModule.tsx",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "lang-th@src/modules/design/DesignModule.tsx",
       "rule": "lang-th",
       "file": "src/modules/design/DesignModule.tsx",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "lang-th@src/modules/erp/ErpModule.tsx",
       "rule": "lang-th",
       "file": "src/modules/erp/ErpModule.tsx",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "lang-th@src/modules/hr/HrModule.tsx",
       "rule": "lang-th",
       "file": "src/modules/hr/HrModule.tsx",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "lang-th@src/modules/intake/IntakeModule.tsx",
       "rule": "lang-th",
       "file": "src/modules/intake/IntakeModule.tsx",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "lang-th@src/modules/mirrors/MirrorsModule.tsx",
       "rule": "lang-th",
       "file": "src/modules/mirrors/MirrorsModule.tsx",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "lang-th@src/modules/onboarding/Onboarding.tsx",
       "rule": "lang-th",
       "file": "src/modules/onboarding/Onboarding.tsx",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "lang-th@src/modules/security/SecurityModule.tsx",
       "rule": "lang-th",
       "file": "src/modules/security/SecurityModule.tsx",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "z-index-guess@scripts/spatial/spatial-falsify.mjs",
       "rule": "z-index-guess",
       "file": "scripts/spatial/spatial-falsify.mjs",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     }
   ]
 }

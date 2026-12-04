@@ -46,3 +46,6 @@ data/
 
 # MSH deployed mirror (the bytes the public route serves)
 .spatial-deployed
+
+# non-slop render screenshots
+non-slop-shots/
